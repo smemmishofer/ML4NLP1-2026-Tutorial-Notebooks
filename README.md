@@ -52,4 +52,4 @@ Named Entity Recognition using Transformer Encoders. In this exercise, you will 
 LLM Prompting and Fine-tuning with Decoder Models. In this exercise, you will compare a base LLM with its instruction-tuned version, experiment with zero-shot, few-shot and chain-of-thought prompting, fine-tune a small LLM with QLoRA using Unsloth, and validate structured outputs. See the exercise sheet for more details: [Exercise 05](./exercises/ex5)
 
 ### Exercise 06: 
-Topic Modeling using LDA and CTM. See the exercise sheet for more details: [Exercise 06](./exercises/ex6_old)
+Topic Modelling with LDA and BERTopic. In this exercise, you will explore the titles of computer science publications from three periods with a bag-of-words topic model (LDA) and an embedding-based topic model (BERTopic), and evaluate the topics without gold labels, using coherence scores and a word intrusion test. See the exercise sheet for more details: [Exercise 06](./exercises/ex6)
