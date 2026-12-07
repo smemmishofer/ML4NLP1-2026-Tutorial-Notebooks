@@ -26,7 +26,7 @@ In this repository, you will find the notebooks for the tutorials and exercises 
 - **Week 09**: Introduction to GLiNER and NuExtract — [W09_introduction_to_gliner_nuextract.ipynb](./tutorials_notebooks_in_class_2026/W09_introduction_to_gliner_nuextract.ipynb); slides: [W09_from_bert_to_gliner_slides.pdf](./tutorials_notebooks_in_class_2026/W09_from_bert_to_gliner_slides.pdf)
 - **Week 10**: Introduction to prompt engineering — [W10_introduction_to_prompt_engineering.ipynb](./tutorials_notebooks_in_class_2026/W10_introduction_to_prompt_engineering.ipynb); slides: [W10_prompting_and_finetuning_slides.pdf](./tutorials_notebooks_in_class_2026/W10_prompting_and_finetuning_slides.pdf)
 - **Week 11**: Strawberry Challenge, a prompt engineering competition — [W11_strawberry_challenge.ipynb](./tutorials_notebooks_in_class_2026/W11_strawberry_challenge.ipynb); optional: picoGPT, GPT-2 in NumPy step by step — [W11_picoGPT.ipynb](./tutorials_notebooks_in_class_2026/W11_picoGPT.ipynb)
-- **Week 13**: Vector search with Qdrant — [W13_Qdrant_demo.ipynb](./tutorials_notebooks_in_class_2026/W13_Qdrant_demo.ipynb) *(2025 version)*
+- **Week 13**: Vector search with Qdrant — [W13_Qdrant_demo.ipynb](./tutorials_notebooks_in_class_2026/W13_Qdrant_demo.ipynb)
 - **Week 14**: Exam preparation — [W14 ML4NLP1-2025 - Exam Prep.pdf](./tutorials_notebooks_in_class_2026/W14%20ML4NLP1-2025%20-%20Exam%20Prep.pdf) *(2025 version)*
 
 Tutorials marked *(2025 version)* are still the versions from last year and will be replaced with the 2026 versions as the semester progresses.
